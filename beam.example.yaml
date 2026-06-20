@@ -1,0 +1,9 @@
+grpc_url: "https://your-grpc-endpoint:443"
+grpc_token: "your-grpc-token"
+keypair: "/path/to/id.json"
+rpc_url: "https://api.mainnet-beta.solana.com"
+listen: "0.0.0.0:11222"
+metrics_addr: "0.0.0.0:9100"
+
+# allowed_pubkeys:
+  # - "11111111111111111111111111111111"
